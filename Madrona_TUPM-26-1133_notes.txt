@@ -1,0 +1,5 @@
+Student: Madrona
+Student ID: TUPM-26-1133
+Seed digit: 3
+ID sum: 16
+Verification value: 115

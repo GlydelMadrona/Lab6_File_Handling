@@ -1,0 +1,12 @@
+PYTHON FILE-HANDLING PROCESSING REPORT
+--------------------------------------
+Last Name: Madrona
+Student ID: TUPM-26-1133
+Seed Digit: 3
+ID Sum: 16
+Verification Value: 115
+Dataset Sample Size: 66
+Valid Records: 66
+Average Global Active Power: 4.096484848484849
+JSON FILE: Madrona_TUPM-26-1133_record.json
+Backup File: Madrona_TUPM-26-1133_record.csv
