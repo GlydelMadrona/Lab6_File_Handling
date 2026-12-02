@@ -1,0 +1,12 @@
+{
+    "student": "MADRONA",
+    "student_id": "TUPM-26-1133",
+    "operating_system": "iOS",
+    "target_behavior_class": 4,
+    "total_dataset_records": 700,
+    "matching_operating_system_records": 146,
+    "records_in_target_behavior_class": 29,
+    "invalid_records": 0,
+    "average_battery_drain_mAh_per_day": 2123.206896551724,
+    "average_data_usage_MB_per_day": 1221.448275862069
+}
